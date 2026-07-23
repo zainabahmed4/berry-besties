@@ -76,8 +76,8 @@ Another challenge was building a responsive visual design around large character
 
 ## Image Credits
 
-- Home screen farm background: [Pinterest source](https://www.pinterest.com/pin/851672979578231607/)
-- Animal character images: [Pinterest source](https://www.pinterest.com/pin/914862420709177/)
+- [Home screen farm background](https://www.pinterest.com/pin/851672979578231607/)
+- [Animal character images](https://www.pinterest.com/pin/914862420709177/)
 
 These images are credited to the sources where they were found. All rights remain with their respective creators and copyright holders.
 
